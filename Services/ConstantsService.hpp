@@ -1,0 +1,7 @@
+#ifndef CONSTANTS_SERVICE_HPP
+#define CONSTANTS_SERVICE_HPP
+
+#define EPSILON 1e-8
+
+
+#endif
